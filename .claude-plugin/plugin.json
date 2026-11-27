@@ -1,0 +1,8 @@
+{
+  "name": "skills",
+  "version": "1.0.0",
+  "description": "Code-cleanup and writing skills: nfc, no-useeffect-november, unsloppable.",
+  "author": { "name": "Apaonum" },
+  "repository": "https://github.com/Apaonum/skills",
+  "license": "MIT"
+}
