@@ -1,7 +1,7 @@
 {
   "name": "skills",
-  "owner": { "name": "Apaonum" },
-  "description": "Personal agent skills by Apaonum.",
+  "owner": { "name": "apaonum" },
+  "description": "Personal agent skills by apaonum.",
   "plugins": [
     { "name": "skills", "source": "./" }
   ]

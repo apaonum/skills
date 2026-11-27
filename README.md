@@ -17,13 +17,13 @@ All three are **user-invoked only**: the agent never starts them on its own, so 
 ### Any agent (Claude Code, Cursor, Codex, Copilot, ...) via the skills CLI
 
 ```bash
-npx skills add Apaonum/skills
+npx skills add apaonum/skills
 ```
 
 ### Claude Code plugin
 
 ```
-/plugin marketplace add Apaonum/skills
+/plugin marketplace add apaonum/skills
 /plugin install skills@skills
 ```
 
@@ -32,7 +32,7 @@ Commands are namespaced as a plugin: `/skills:nfc`, `/skills:no-useeffect-novemb
 ### Manual
 
 ```bash
-git clone https://github.com/Apaonum/skills
+git clone https://github.com/apaonum/skills
 for s in skills/skills/*/; do ln -s "$PWD/$s" ~/.claude/skills/"$(basename "$s")"; done
 ```
 
